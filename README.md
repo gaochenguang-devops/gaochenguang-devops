@@ -2,7 +2,7 @@
 我是**高晨光**，一名6年经验SRE/云原生运维工程师。
 专注于Linux运维、私有/公有云底座实施交付、Kubernetes云原生、运维自动化、私有化大模型部署。有大规模服务器集群、国产化信创改造项目落地经验。
 
-📫 联系邮箱：**hpu_gcg@163.com**
+📫 联系邮箱：**gaochenguang1107@gmail.com**
 
 ### 🛠 Tech Stack
 <p align="left">
